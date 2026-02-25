@@ -5,6 +5,7 @@
   "main": "./extension.js",
   "publisher": "ssaurexd",
   "activationEvents": [],
+  "license": "MIT",
   "engines": {
     "vscode": "^1.89.0"
   },
