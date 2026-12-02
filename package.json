@@ -18,6 +18,16 @@
         "label": "SSXD Theme",
         "uiTheme": "vs-dark",
         "path": "./ssxd.json"
+      },
+      {
+        "label": "SSXD Theme Dark",
+        "uiTheme": "vs-dark",
+        "path": "./ssxd-dark.json"
+      },
+      {
+        "label": "SSXD Theme Light",
+        "uiTheme": "vs",
+        "path": "./ssxd-light.json"
       }
     ]
   },

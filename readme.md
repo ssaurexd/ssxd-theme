@@ -1,30 +1,36 @@
-# VSCode SSXD Theme
+# SSXD Theme
 
-A Visual Studio Code theme inspired by the beautiful Ayu color scheme.
+An Ayu-inspired color theme for Visual Studio Code and compatible editors such as Antigravity.
 
-## Features
+## Variants
 
-- Carefully selected colors from the Ayu palette
-- Three variants: Light, Mirage, and Dark
-- Optimized for readability and long coding sessions
-- Consistent highlighting across multiple languages
+- **SSXD Theme**: the original, unchanged theme.
+- **SSXD Theme Dark**: a soft dark gray background with muted accents.
+- **SSXD Theme Light**: a warm off-white background with darker accents.
+
+Both new variants retain the original TextMate syntax scopes and use a minimum 4.5:1 contrast ratio for their foreground colors against the normal editor background, including comments. Semantic highlighting and user customizations may change the displayed colors. This is a targeted readability check, not a claim that the entire interface conforms to WCAG.
 
 ## Installation
 
-1. Open VSCode
-2. Go to Extensions (Ctrl+Shift+X)
-3. Search for "SSXD Theme"
-4. Click Install
-5. Press Ctrl+K Ctrl+T to open the theme selector
-6. Select your preferred Ayu variant
+1. Install **SSXD Theme** from your editor's extensions marketplace.
+2. Open the color theme selector (`Ctrl+K`, then `Ctrl+T`, or `Cmd+K`, then `Cmd+T` on macOS).
+3. Choose **SSXD Theme**, **SSXD Theme Dark**, or **SSXD Theme Light**.
+
+## Visual comfort
+
+There is no universally more comfortable light or dark mode. A [tablet study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12027292/) found no significant difference in reported visual fatigue between the two modes, though other measured outcomes differed. These palettes are design choices, not a medical treatment or a guarantee against eye strain.
+
+The syntax contrast target follows the [WCAG minimum for normal text](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html). Adjust screen brightness to your surroundings, avoid reflections ([OSHA](https://www.osha.gov/etools/computer-workstations/workstation-environment)), and take regular breaks: the [American Academy of Ophthalmology](https://www.aao.org/blue-light) suggests looking 20 feet away for 20 seconds every 20 minutes. Choose whichever variant feels most comfortable in your lighting.
 
 ## Example
 
-![SSXD Theme Example](example/code.png)
+![Original SSXD Theme example](example/code.png)
 
 ## Contributing
 
-Feel free to contribute to this theme by opening issues or submitting pull requests on GitHub.
+Issues and pull requests are welcome.
+
+Run the theme checks with `node --test test/themes.test.js` (Node.js 18 or newer).
 
 ## License
 
