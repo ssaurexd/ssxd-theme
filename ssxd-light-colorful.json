@@ -1,6 +1,20 @@
 {
   "$schema": "vscode://schemas/color-theme",
   "type": "light",
+  "semanticTokenColors": {
+    "function": "#1766a6",
+    "method": "#1766a6",
+    "function.declaration": "#1766a6",
+    "method.declaration": "#1766a6",
+    "variable": "#b34700",
+    "variable.readonly": "#7b2e9b",
+    "property": "#007b70",
+    "property.readonly": "#007b70",
+    "parameter": {
+      "foreground": "#7b2e9b",
+      "fontStyle": "italic"
+    }
+  },
   "colors": {
     "foreground": "#41443e",
     "editor.foreground": "#41443e",
@@ -494,7 +508,7 @@
         "support.function.go"
       ],
       "settings": {
-        "foreground": "#8a6200"
+        "foreground": "#1766a6"
       }
     },
     {
@@ -503,7 +517,7 @@
         "support.macro"
       ],
       "settings": {
-        "foreground": "#8a6200"
+        "foreground": "#1766a6"
       }
     },
     {
@@ -511,7 +525,7 @@
         "support.function.console"
       ],
       "settings": {
-        "foreground": "#8a6200"
+        "foreground": "#1766a6"
       }
     },
     {
@@ -545,7 +559,7 @@
         "support.function"
       ],
       "settings": {
-        "foreground": "#8a6200"
+        "foreground": "#1766a6"
       }
     },
     {
@@ -588,8 +602,19 @@
         "entity.other.attribute-name"
       ],
       "settings": {
-        "foreground": "#08765b",
-        "fontStyle": "italic"
+        "foreground": "#704482",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "meta.tag.attributes.tsx string",
+        "meta.tag.attributes.jsx string",
+        "meta.tag.attributes.ts.tsx string",
+        "meta.tag.attributes.js.jsx string"
+      ],
+      "settings": {
+        "foreground": "#087a2d"
       }
     },
     {
@@ -1060,11 +1085,46 @@
     },
     {
       "scope": [
-        "meta.jsx.children.ts.tsx",
-        "meta.jsx.children.js.jsx"
+        "meta.jsx.children.ts.tsx variable",
+        "meta.jsx.children.js.jsx variable",
+        "meta.jsx.children.ts.tsx entity.name.variable",
+        "meta.jsx.children.js.jsx entity.name.variable"
+      ],
+      "settings": {
+        "foreground": "#b34700"
+      }
+    },
+    {
+      "scope": [
+        "meta.jsx.children.ts.tsx variable.other.property",
+        "meta.jsx.children.js.jsx variable.other.property",
+        "meta.jsx.children.ts.tsx variable.other.constant.property",
+        "meta.jsx.children.js.jsx variable.other.constant.property"
       ],
       "settings": {
         "foreground": "#007b70"
+      }
+    },
+    {
+      "scope": [
+        "meta.jsx.children.ts.tsx variable.other.constant",
+        "meta.jsx.children.js.jsx variable.other.constant",
+        "meta.jsx.children.ts.tsx constant",
+        "meta.jsx.children.js.jsx constant"
+      ],
+      "settings": {
+        "foreground": "#7b2e9b"
+      }
+    },
+    {
+      "scope": [
+        "meta.jsx.children.ts.tsx entity.name.function",
+        "meta.jsx.children.js.jsx entity.name.function",
+        "meta.jsx.children.ts.tsx support.function",
+        "meta.jsx.children.js.jsx support.function"
+      ],
+      "settings": {
+        "foreground": "#1766a6"
       }
     },
     {

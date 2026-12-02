@@ -1,7 +1,7 @@
 {
   "name": "ssxd",
   "displayName": "SSXD Theme",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "main": "./extension.js",
   "publisher": "ssaurexd",
   "activationEvents": [],
