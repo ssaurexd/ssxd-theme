@@ -1,7 +1,7 @@
 {
   "name": "ssxd",
   "displayName": "SSXD Theme",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "main": "./extension.js",
   "publisher": "ssaurexd",
   "activationEvents": [],
@@ -28,6 +28,26 @@
         "label": "SSXD Theme Light",
         "uiTheme": "vs",
         "path": "./ssxd-light.json"
+      },
+      {
+        "label": "SSXD Theme Dark Colorful",
+        "uiTheme": "vs-dark",
+        "path": "./ssxd-dark-colorful.json"
+      },
+      {
+        "label": "SSXD Theme Light Colorful",
+        "uiTheme": "vs",
+        "path": "./ssxd-light-colorful.json"
+      },
+      {
+        "label": "SSXD Theme Sage",
+        "uiTheme": "vs-dark",
+        "path": "./ssxd-sage.json"
+      },
+      {
+        "label": "SSXD Theme Slate",
+        "uiTheme": "vs-dark",
+        "path": "./ssxd-slate.json"
       }
     ]
   },

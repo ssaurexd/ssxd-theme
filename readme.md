@@ -7,14 +7,18 @@ An Ayu-inspired color theme for Visual Studio Code and compatible editors such a
 - **SSXD Theme**: the original, unchanged theme.
 - **SSXD Theme Dark**: a soft dark gray background with muted accents.
 - **SSXD Theme Light**: a warm off-white background with darker accents.
+- **SSXD Theme Dark Colorful**: the same dark interface with more saturated, distinct syntax colors.
+- **SSXD Theme Light Colorful**: the same light interface with more saturated, distinct syntax colors.
+- **SSXD Theme Sage**: warm charcoal surfaces with quiet sage-green accents and softly differentiated syntax.
+- **SSXD Theme Slate**: neutral blue-gray surfaces with restrained slate-blue accents and low-glare syntax colors.
 
-Both new variants retain the original TextMate syntax scopes and use a minimum 4.5:1 contrast ratio for their foreground colors against the normal editor background, including comments. Semantic highlighting and user customizations may change the displayed colors. This is a targeted readability check, not a claim that the entire interface conforms to WCAG.
+All variants retain the original TextMate syntax scopes and use a minimum 4.5:1 contrast ratio for their foreground colors against the normal editor background, including comments. Semantic highlighting and user customizations may change the displayed colors. This is a targeted readability check, not a claim that the entire interface conforms to WCAG.
 
 ## Installation
 
 1. Install **SSXD Theme** from your editor's extensions marketplace.
 2. Open the color theme selector (`Ctrl+K`, then `Ctrl+T`, or `Cmd+K`, then `Cmd+T` on macOS).
-3. Choose **SSXD Theme**, **SSXD Theme Dark**, or **SSXD Theme Light**.
+3. Choose one of the SSXD Theme variants.
 
 ## Visual comfort
 
@@ -24,7 +28,29 @@ The syntax contrast target follows the [WCAG minimum for normal text](https://ww
 
 ## Example
 
-![Original SSXD Theme example](example/code.png)
+### Original
+
+![Original SSXD Theme example](example/code-original.png)
+
+### Dark variants
+
+| SSXD Theme Dark | SSXD Theme Dark Colorful |
+| --- | --- |
+| ![SSXD Theme Dark example](example/code-dark.png) | ![SSXD Theme Dark Colorful example](example/code-dark-colorful.png) |
+
+### Light variants
+
+| SSXD Theme Light | SSXD Theme Light Colorful |
+| --- | --- |
+| ![SSXD Theme Light example](example/code-light.png) | ![SSXD Theme Light Colorful example](example/code-light-colorful.png) |
+
+### Sage and Slate
+
+Both variants recolor the complete interface and syntax palette while retaining the original theme structure.
+
+| SSXD Theme Sage | SSXD Theme Slate |
+| --- | --- |
+| ![SSXD Theme Sage example](example/code-sage.png) | ![SSXD Theme Slate example](example/code-slate.png) |
 
 ## Contributing
 
